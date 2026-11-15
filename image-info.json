@@ -1,15 +1,15 @@
 [
     {
-        "Id": "sha256:849a70e126a5ca3a537307ff3593e671f4ac388ace17996d3f334db6f09d7faa",
+        "Id": "sha256:3105ebb71633b12585d2d8d3781440844f54bb9e349f0863cba20104cdeb9362",
         "RepoTags": [
             "ghcr.io/righettod/toolbox-jwt:main",
             "ghcr.io/righettod/toolbox-jwt:nightly"
         ],
         "RepoDigests": [
-            "ghcr.io/righettod/toolbox-jwt@sha256:849a70e126a5ca3a537307ff3593e671f4ac388ace17996d3f334db6f09d7faa"
+            "ghcr.io/righettod/toolbox-jwt@sha256:3105ebb71633b12585d2d8d3781440844f54bb9e349f0863cba20104cdeb9362"
         ],
         "Comment": "buildkit.dockerfile.v0",
-        "Created": "2026-11-08T00:27:04.771723266Z",
+        "Created": "2026-11-15T00:27:34.568134052Z",
         "Config": {
             "Env": [
                 "PATH=/work/pyenv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
@@ -22,11 +22,11 @@
             "Labels": {
                 "org.opencontainers.image.authors": "dominique.righetto@gmail.com",
                 "org.opencontainers.image.base.name": "righettod/toolbox-jwt:main",
-                "org.opencontainers.image.created": "2026-11-08T00:25:57.936Z",
+                "org.opencontainers.image.created": "2026-11-15T00:26:22.522Z",
                 "org.opencontainers.image.description": "Docker toolbox with different scripts having for the objective to perform different kinds of attacks against JWT tokens.",
                 "org.opencontainers.image.documentation": "https://github.com/righettod/toolbox-jwt",
                 "org.opencontainers.image.licenses": "GPL-3.0",
-                "org.opencontainers.image.revision": "92941a59865423f060205cbed02416b33bddfe83",
+                "org.opencontainers.image.revision": "8b825e63827386e89de944d54416dee0c567ccf8",
                 "org.opencontainers.image.source": "https://github.com/righettod/toolbox-jwt",
                 "org.opencontainers.image.title": "toolbox-jwt",
                 "org.opencontainers.image.url": "https://github.com/righettod/toolbox-jwt",
@@ -36,44 +36,44 @@
         },
         "Architecture": "amd64",
         "Os": "linux",
-        "Size": 339750997,
+        "Size": 348511431,
         "RootFS": {
             "Type": "layers",
             "Layers": [
-                "sha256:bec87777bc2fb2edcdf9af11df1531469e7df911309c1413082b18fcb8610278",
-                "sha256:c31d71f801bb38c7b544b2ce3dc0485ba74cb83cee8779ac8a3d9cb0bb590000",
-                "sha256:e7685b8635a7f7553aa9945448876db3a5831e3f18b3815453f09189f66b19cf",
-                "sha256:8011fb25d9abc9e4f00b9e727b4111e64e4d5112fb669b7f37f6fdb8dd1ff643",
+                "sha256:21210938f5a37a9887b2d0a20428917b923a636ca6efe038c3c7d9cd9f1f9b61",
+                "sha256:d631113b87df94a083fbd3b9e997f8e677fcbbf2e09b67c0b9e017079fe2496d",
+                "sha256:14749e7e7738555d3e2d6cbbcadd7fb9371f3942976a3c308a3449cfe7e76b15",
+                "sha256:37536437492f302bc3dea02fb745810382cb3514ecc84e0ac4091d54196cb670",
                 "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
-                "sha256:25a4f5ddb01e8bbfbab06021264ee696410bfff0400267818e98b6d847e7ec31",
-                "sha256:aad811dce7915f3f8deaf5e51f76921a9f94b9c8e59c92bb8274df293f129b5e",
-                "sha256:aebe4879fb6e719d566cacadc2007c6d3692dd5cc69e66d331390fdc532ac7f2",
-                "sha256:9b3d9d1f4df3ab84447efe21a106edf6fae19138a64d0e1565c527c18b8c9577",
-                "sha256:1b1262f3b5a278e93269cc802e4980e20f551094a0531389c02327761f8bbb48",
-                "sha256:e3c30f1f85bdc47944f2d9aba19e13061cf3c2c8090f416803bfb40ea03f3269",
-                "sha256:380c0a9d9921e78e66e376ea59071cf9698982291a9a85674e451bf02e67b0e9",
-                "sha256:74b3e5d72fc40f180874ea8cf6e9ba34f9dd72266d6e0ed7eb1423913bf6865b",
-                "sha256:8471bb4c5c391f77218e6dea829602fadc10c3dcf7be4feee77d214e7e654ded",
+                "sha256:fff144fcdc972770800ee79f0543c6e52121220abe6e50a3d58477d947c2b4cc",
+                "sha256:3c9cb7a2caf4c719733cd17996d490c3d96e727ff2cda1c0e2f158e71e8667d9",
+                "sha256:cbe0015ef99393157cda3b1c517ff665dd24ca2c5be129468ca01a65da6bd657",
+                "sha256:e8f11da05fd1c122b6231d098f4f33f34587dcbca697db0d034b3eb881d06840",
+                "sha256:e7c379ef6a3ea30df676b59930ea4c1dac380c8d0d04fa890bcec6b0208c6aa3",
+                "sha256:9e0fd9fd32b4445c66ae1adf886028db6fa83268db9284be02219401c2036917",
+                "sha256:8c7561500a347c3ba228c21f1782b9a863e76b9ca7ea101106a9a70b8cc1d7a2",
+                "sha256:5e7f3997e82fcbdb462caa24adae41d16d6eb9aa0d83707eab018df3798d8756",
+                "sha256:f4ccd9f2ba4b7d752a20b7df533e66910dd719e9f95048e65f4c901474184497",
                 "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
                 "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
-                "sha256:791e17e70c821af9d22753e24f06ae48a1a2eeb2d1de8c9e8000755275968a85",
-                "sha256:43190fc267d47af0814d2ad9724a0da3fc0192214d27b8559c9993f61a789cb3",
-                "sha256:8ff9aebb8e6e61f59918d7b72d1f06cd9366c6ca6baa5888ecdfc45c32bf13c1"
+                "sha256:f2c841a8d7ecda096a52cb3da2cdac698176cb99eb02192dd0aa1553d5d89879",
+                "sha256:399c33f88faa05547095659e0dc72b80ce04fd347f4d4ac43e97cd86b8734d6e",
+                "sha256:512750f68e255582d3090f6d4ed33b2057afc6605daf0b037309b085cd99d8a1"
             ]
         },
         "Metadata": {
-            "LastTagTime": "2026-11-08T00:27:22.874446404Z"
+            "LastTagTime": "2026-11-15T00:27:57.046708729Z"
         },
         "Descriptor": {
             "mediaType": "application/vnd.oci.image.index.v1+json",
-            "digest": "sha256:849a70e126a5ca3a537307ff3593e671f4ac388ace17996d3f334db6f09d7faa",
+            "digest": "sha256:3105ebb71633b12585d2d8d3781440844f54bb9e349f0863cba20104cdeb9362",
             "size": 856
         },
         "Identity": {
             "Build": [
                 {
-                    "Ref": "n1zkaw43jhsfuusavq8gjomwr",
-                    "CreatedAt": "2026-11-08T00:27:22.87897387Z"
+                    "Ref": "s10oez80qltl87c94scb8bn7a",
+                    "CreatedAt": "2026-11-15T00:27:57.051210792Z"
                 }
             ]
         }
